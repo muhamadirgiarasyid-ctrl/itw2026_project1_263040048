@@ -1,5 +1,4 @@
 
-/* Pengaturan Dasar */
 * {
     margin: 0;
     padding: 0;
@@ -9,8 +8,8 @@
 
 body {
     font-family: Arial, sans-serif;
-    color: #222;
-    background: #4a575e;
+    color: #29bced;
+    background: linear-gradient(to right, #034868, #000000);
     line-height: 1.6;
 }
 
@@ -54,7 +53,7 @@ nav a:hover {
     color: #3b82f6;
 }
 
-/* Semua Section */
+
 section {
     padding: 70px 8%;
 }
@@ -79,7 +78,7 @@ section h2 {
 }
 
 .beranda h1 span {
-    color: #2563eb;
+    color: rgb(255, 255, 255);   
 }
 
 .beranda h3 {
@@ -87,7 +86,7 @@ section h2 {
 }
 
 .beranda p {
-    color: #666;
+    color: #ffffff;
     margin-bottom: 25px;
     max-width: 450px;
 }
@@ -99,7 +98,7 @@ section h2 {
     object-fit: cover;
 }
 
-/* Tombol */
+
 .tombol {
     display: inline-block;
     padding: 10px 20px;
@@ -113,19 +112,16 @@ section h2 {
     background: #1d4ed8;
 }
 
-/* Tentang */
 #tentang {
-    background: #f3f4f6;
+    background: linear-gradient(to right, #b4e7ff, #acacac);
 }
 
 #tentang p {
-    max-width: 700px;
+    max-width: 4400px;
     margin: auto;
-    text-align: center;
-    color: #666;
+    color: #1d88c2;
 }
 
-/* Keahlian */
 .keahlian {
     display: flex;
     justify-content: center;
@@ -141,7 +137,6 @@ section h2 {
     font-weight: bold;
 }
 
-/* Kontak */
 #kontak {
     text-align: center;
 }
@@ -150,7 +145,6 @@ section h2 {
     margin-bottom: 20px;
 }
 
-/* Footer */
 footer {
     padding: 20px;
     background: linear-gradient(to right, #3884a8, #0040ca);
@@ -164,7 +158,6 @@ footer {
     border-radius: 50px;
 }
 
-/* Tampilan HP */
 @media (max-width: 600px) {
     nav {
         flex-direction: column;
