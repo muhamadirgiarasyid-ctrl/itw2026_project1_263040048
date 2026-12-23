@@ -1,0 +1,198 @@
+
+/* Pengaturan Dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #222;
+    background: #4a575e;
+    line-height: 1.6;
+}
+
+header {
+    padding: 20px 8%;
+    background: linear-gradient(to right, #3884a8, #0040ca);
+    position: sticky;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    border-radius: 50px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    color: white;
+}
+
+nav h2 span {
+    color: #3b82f6;
+}
+
+nav ul {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #3b82f6;
+}
+
+/* Semua Section */
+section {
+    padding: 70px 8%;
+}
+
+section h2 {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* Beranda */
+.beranda {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    min-height: 450px;
+}
+
+.beranda h1 {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.beranda h1 span {
+    color: #2563eb;
+}
+
+.beranda h3 {
+    margin-bottom: 15px;
+}
+
+.beranda p {
+    color: #666;
+    margin-bottom: 25px;
+    max-width: 450px;
+}
+
+.beranda img {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Tombol */
+.tombol {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #2563eb;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.tombol:hover {
+    background: #1d4ed8;
+}
+
+/* Tentang */
+#tentang {
+    background: #f3f4f6;
+}
+
+#tentang p {
+    max-width: 700px;
+    margin: auto;
+    text-align: center;
+    color: #666;
+}
+
+/* Keahlian */
+.keahlian {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.keahlian div {
+    padding: 20px 35px;
+    background: #f3f4f6;
+    border-radius: 5px;
+    color: #2563eb;
+    font-weight: bold;
+}
+
+/* Kontak */
+#kontak {
+    text-align: center;
+}
+
+#kontak p {
+    margin-bottom: 20px;
+}
+
+/* Footer */
+footer {
+    padding: 20px;
+    background: linear-gradient(to right, #3884a8, #0040ca);
+    color: white;
+    text-align: center;
+    position: sticky;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    border-radius: 50px;
+}
+
+/* Tampilan HP */
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .beranda {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .beranda h1 {
+        font-size: 28px;
+    }
+
+    .beranda p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .beranda img {
+        width: 180px;
+        height: 180px;
+    }
+}
