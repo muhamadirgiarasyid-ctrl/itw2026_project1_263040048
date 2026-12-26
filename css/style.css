@@ -397,7 +397,6 @@ footer {
     }
 
 
-    /* BERANDA HP */
     .beranda {
         flex-direction: column-reverse;
         text-align: center;
@@ -420,7 +419,6 @@ footer {
     }
 
 
-    /* TENTANG HP */
     #tentang p {
         max-width: 100%;
         font-size: 14px;
@@ -428,7 +426,7 @@ footer {
     }
 
 
-    /* KEAHLIAN HP */
+  
     .keahlian {
         gap: 10px;
     }
@@ -439,7 +437,7 @@ footer {
     }
 
 
-    /* SERTIFIKAT HP */
+
     .sertifikat-container {
         grid-template-columns: 1fr;
     }
