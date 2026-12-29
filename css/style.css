@@ -130,7 +130,6 @@ section h2 {
 
 .beranda h1 span {
     background: linear-gradient(to right, #3884a8, #e05c1a);
-
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
 }
@@ -276,37 +275,45 @@ section h2 {
 }
 
 
+
 /* =================================
    KEAHLIAN
 ================================= */
-
+#keahlian {
+    text-align: center;
+}
+#keahlian h2 {
+    color: #29bced;
+    margin-bottom: 35px;
+}
+.keahlian-container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 40px;
+    background: linear-gradient(to right, #073b53, #021b2b);
+    border: 1px solid #29bced;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
 .keahlian {
-    display: flex;
-
-    justify-content: center;
-
-    flex-wrap: wrap;
-
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
     gap: 20px;
 }
-
 .keahlian div {
-    padding: 20px 35px;
-
+    padding: 25px 15px;
     background: #f3f4f6;
-
-    border-radius: 5px;
-
+    border: 2px solid transparent;
+    border-radius: 10px;
     color: #2563eb;
-
     font-weight: bold;
-
     transition: all 0.3s ease;
 }
-
 .keahlian div:hover {
+    background: #29bced;
+    color: #000000;
+    border-color: white;
     transform: translateY(-5px);
-
     box-shadow: 0 5px 15px rgba(41, 188, 237, 0.3);
 }
 
