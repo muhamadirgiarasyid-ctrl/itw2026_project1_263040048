@@ -1,5 +1,8 @@
 
-/* PENGATURAN DASAR */
+/* =================================
+   PENGATURAN DASAR
+================================= */
+
 * {
     margin: 0;
     padding: 0;
@@ -8,14 +11,17 @@
 }
 
 body {
-    font-family: Arial, sans-serif;
+    font-family: 'Arimo', sans-serif;
     color: #29bced;
     background: linear-gradient(to right, #034868, #000000);
     line-height: 1.6;
 }
 
 
-/* HEADER DAN NAVBAR */
+/* =================================
+   HEADER DAN NAVBAR
+================================= */
+
 header {
     padding: 20px 8%;
     background: linear-gradient(to right, #3884a8, #0040ca);
@@ -33,6 +39,7 @@ nav {
     display: flex;
     justify-content: space-between;
     align-items: center;
+
     border-bottom: 4px solid #000000;
     padding-bottom: 8px;
 }
@@ -53,20 +60,28 @@ nav ul {
 
 nav a {
     display: inline-block;
+
     padding: 10px 20px;
+
     color: white;
     text-decoration: none;
+
     background: #0b3a50;
+
     border: 2px solid transparent;
     border-radius: 10px;
+
     transition: all 0.4s ease;
 }
 
 nav a:hover {
     background: #29bced;
     color: #000000;
+
     border-color: white;
+
     transform: translateY(-5px);
+
     box-shadow: 0 5px 15px rgba(41, 188, 237, 0.4);
 }
 
@@ -75,7 +90,10 @@ nav a:active {
 }
 
 
-/* PENGATURAN SECTION */
+/* =================================
+   PENGATURAN SECTION
+================================= */
+
 section {
     padding: 70px 8%;
 }
@@ -86,12 +104,18 @@ section h2 {
 }
 
 
-/* BERANDA */
+/* =================================
+   BERANDA
+================================= */
+
 .beranda {
     display: flex;
+
     align-items: center;
     justify-content: space-between;
+
     gap: 30px;
+
     min-height: 450px;
 }
 
@@ -106,6 +130,7 @@ section h2 {
 
 .beranda h1 span {
     background: linear-gradient(to right, #3884a8, #e05c1a);
+
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
 }
@@ -116,119 +141,249 @@ section h2 {
 
 .beranda p {
     color: white;
+
     margin-bottom: 25px;
+
     max-width: 450px;
 }
 
 .beranda img {
     width: 220px;
     height: 220px;
+
     border-radius: 50%;
+
     object-fit: cover;
 }
 
 
-/* TOMBOL UMUM */
+/* =================================
+   TOMBOL UMUM
+================================= */
+
 .tombol {
     display: inline-block;
+
     padding: 10px 20px;
+
     background: #010204;
     color: white;
+
     text-decoration: none;
+
     border-radius: 5px;
+
     transition: all 0.3s ease;
 }
 
 .tombol:hover {
     background: #1d4ed8;
+
     transform: translateY(-3px);
 }
 
 
-/* TENTANG SAYA */
+/* =================================
+   TENTANG SAYA
+================================= */
+
 #tentang {
+    padding: 80px 8%;
+
     background: linear-gradient(to right, #b4e7ff, #acacac);
 }
 
-#tentang p {
-    max-width: 1000px;
-    margin: 0 auto 15px;
-    color: #1d88c2;
+
+/* CONTAINER UTAMA */
+
+.tentang-container {
+    max-width: 1050px;
+
+    margin: auto;
+
+    padding: 40px 50px;
+
+    background: #f8fcff;
+
+    border-radius: 20px;
+
+    border: 2px solid rgba(41, 188, 237, 0.5);
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+
+    transition: all 0.3s ease;
 }
 
 
-/* KEAHLIAN */
+/* HOVER CONTAINER */
+
+.tentang-container:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+}
+
+
+/* JUDUL TENTANG SAYA */
+
+.tentang-container h2 {
+    text-align: center;
+
+    color: #078fc4;
+
+    font-size: 30px;
+
+    margin-bottom: 30px;
+
+    font-family: 'Arimo', sans-serif;
+}
+
+
+/* CONTAINER ISI PARAGRAF */
+
+.tentang-content {
+    padding: 25px 30px;
+
+    background: #e8f6fc;
+
+    border-radius: 12px;
+
+    border-left: 5px solid #29bced;
+}
+
+
+/* PARAGRAF */
+
+.tentang-content p {
+    color: #24546b;
+
+    font-family: 'Arimo', sans-serif;
+
+    font-size: 16px;
+
+    line-height: 1.8;
+
+    text-align: justify;
+
+    margin-bottom: 18px;
+}
+
+
+/* PARAGRAF TERAKHIR */
+
+.tentang-content p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* =================================
+   KEAHLIAN
+================================= */
+
 .keahlian {
     display: flex;
+
     justify-content: center;
+
     flex-wrap: wrap;
+
     gap: 20px;
 }
 
 .keahlian div {
     padding: 20px 35px;
+
     background: #f3f4f6;
+
     border-radius: 5px;
+
     color: #2563eb;
+
     font-weight: bold;
+
     transition: all 0.3s ease;
 }
 
 .keahlian div:hover {
     transform: translateY(-5px);
+
     box-shadow: 0 5px 15px rgba(41, 188, 237, 0.3);
 }
 
 
+/* =================================
+   SERTIFIKAT
+================================= */
 
-/* SERTIFIKAT */
 #sertifikat {
     text-align: center;
 }
 
 #sertifikat h2 {
     color: #29bced;
+
     margin-bottom: 40px;
 }
 
 .sertifikat-container {
     display: grid;
+
     grid-template-columns: repeat(3, 1fr);
+
     gap: 25px;
+
     max-width: 1100px;
+
     margin: auto;
 }
 
 .sertifikat-card {
     background: #073b53;
+
     padding: 18px;
+
     border-radius: 15px;
+
     border: 1px solid #29bced;
+
     transition: all 0.3s ease;
+
     overflow: hidden;
 }
 
 .sertifikat-card:hover {
     transform: translateY(-8px);
+
     box-shadow: 0 10px 25px rgba(41, 188, 237, 0.3);
+
     border-color: white;
 }
 
+
 /* GAMBAR SERTIFIKAT */
+
 .sertifikat-card a {
     display: block;
+
     overflow: hidden;
+
     border-radius: 10px;
+
     cursor: pointer;
 }
 
 .sertifikat-card img {
     display: block;
+
     width: 100%;
     height: 220px;
+
     object-fit: contain;
+
     background: white;
+
     border-radius: 10px;
+
     transition: transform 0.4s ease;
 }
 
@@ -236,140 +391,215 @@ section h2 {
     transform: scale(1.05);
 }
 
-/* JUDUL */
+
+/* JUDUL SERTIFIKAT */
+
 .sertifikat-card h3 {
     color: #29bced;
+
     font-size: 18px;
+
     margin-top: 18px;
     margin-bottom: 10px;
 }
 
-/* DESKRIPSI */
+
+/* DESKRIPSI SERTIFIKAT */
+
 .sertifikat-card p {
     color: white;
+
     font-size: 14px;
+
     margin-bottom: 12px;
 }
 
+
 /* PETUNJUK KLIK */
+
 .sertifikat-card span {
     display: inline-block;
+
     color: #2d7aa0;
+
     font-size: 12px;
+
     margin-top: 5px;
 }
 
 
+/* =================================
+   KONTAK
+================================= */
 
-
-/* KONTAK */
 #kontak {
     text-align: center;
 }
 
 #kontak > p {
     color: white;
+
     margin-bottom: 30px;
 }
 
 .kontak-container {
     display: grid;
+
     grid-template-columns: 1fr 1fr;
+
     gap: 25px;
+
     max-width: 900px;
+
     margin: auto;
 }
+
+
+/* FORM DAN SOSIAL */
 
 .kontak-form,
 .kontak-sosial {
     background: linear-gradient(to right, #034868, #06304b);
+
     padding: 30px;
+
     border-radius: 15px;
+
     border: 1px solid #29bced;
+
     box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
 }
 
 .kontak-form h3,
 .kontak-sosial h3 {
     color: #29bced;
+
     margin-bottom: 20px;
 }
 
+
+/* FORM INPUT */
+
 .kontak-form form {
     display: flex;
+
     flex-direction: column;
+
     gap: 15px;
 }
 
 .kontak-form input,
 .kontak-form textarea {
     width: 100%;
+
     padding: 12px;
+
     border: 1px solid #29bced;
+
     border-radius: 8px;
+
     background: white;
-    font-family: Arial, sans-serif;
+
+    font-family: 'Arimo', sans-serif;
+
     outline: none;
 }
 
 .kontak-form input:focus,
 .kontak-form textarea:focus {
     border-color: #2563eb;
+
     box-shadow: 0 0 8px rgba(41, 188, 237, 0.5);
 }
 
+
+/* TOMBOL KIRIM */
+
 .kontak-form button {
     padding: 12px;
+
     background: #2563eb;
+
     color: white;
+
     border: none;
+
     border-radius: 8px;
+
     cursor: pointer;
+
     transition: all 0.3s ease;
 }
 
 .kontak-form button:hover {
     background: #29bced;
+
     color: black;
+
     transform: translateY(-3px);
 }
 
+
+/* MEDIA SOSIAL */
+
 .kontak-sosial p {
     color: white;
+
     margin-bottom: 25px;
 }
 
 .kontak-sosial a {
     display: block;
+
     padding: 12px;
+
     margin-bottom: 15px;
+
     background: #2563eb;
+
     color: white;
+
     text-decoration: none;
+
     border-radius: 8px;
+
     transition: all 0.3s ease;
 }
 
 .kontak-sosial a:hover {
     background: #29bced;
+
     color: black;
+
     transform: translateY(-3px);
 }
 
 
-/* FOOTER */
+/* =================================
+   FOOTER
+================================= */
+
 footer {
     padding: 20px;
+
     background: linear-gradient(to right, #3884a8, #0040ca);
+
     color: white;
+
     text-align: center;
+
     font-size: 20px;
+
     border-radius: 50px;
+
     font-family: 'Black Ops One', cursive;
 }
 
 
-/* RESPONSIVE TABLET */
+/* =================================
+   RESPONSIVE TABLET
+================================= */
+
 @media (max-width: 900px) {
 
     nav ul {
@@ -378,6 +608,7 @@ footer {
 
     nav a {
         padding: 9px 12px;
+
         font-size: 15px;
     }
 
@@ -388,18 +619,27 @@ footer {
 }
 
 
-/* RESPONSIVE HANDPHONE */
+/* =================================
+   RESPONSIVE HANDPHONE
+================================= */
+
 @media (max-width: 600px) {
+
+    /* HEADER */
 
     header {
         padding: 15px 5%;
+
         border-radius: 0 0 25px 25px;
     }
 
     nav {
         flex-direction: column;
+
         gap: 15px;
+
         align-items: center;
+
         padding-bottom: 10px;
     }
 
@@ -409,21 +649,29 @@ footer {
 
     nav ul {
         display: flex;
+
         flex-wrap: wrap;
+
         justify-content: center;
+
         gap: 10px;
+
         width: 100%;
     }
 
     nav ul li {
         flex: 1 1 40%;
+
         text-align: center;
     }
 
     nav a {
         display: block;
+
         padding: 10px 5px;
+
         font-size: 14px;
+
         border-radius: 8px;
     }
 
@@ -432,10 +680,15 @@ footer {
     }
 
 
+    /* BERANDA */
+
     .beranda {
         flex-direction: column-reverse;
+
         text-align: center;
+
         padding-top: 40px;
+
         gap: 25px;
     }
 
@@ -454,24 +707,51 @@ footer {
     }
 
 
-    #tentang p {
-        max-width: 100%;
+    /* TENTANG SAYA */
+
+    #tentang {
+        padding: 45px 5%;
+    }
+
+    .tentang-container {
+        padding: 25px 18px;
+
+        border-radius: 15px;
+    }
+
+    .tentang-container h2 {
+        font-size: 24px;
+
+        margin-bottom: 20px;
+    }
+
+    .tentang-content {
+        padding: 18px;
+    }
+
+    .tentang-content p {
         font-size: 14px;
-        text-align: justify;
+
+        line-height: 1.7;
+
+        text-align: left;
     }
 
 
-  
+    /* KEAHLIAN */
+
     .keahlian {
         gap: 10px;
     }
 
     .keahlian div {
         padding: 12px 18px;
+
         font-size: 14px;
     }
 
 
+    /* SERTIFIKAT */
 
     .sertifikat-container {
         grid-template-columns: 1fr;
@@ -482,7 +762,8 @@ footer {
     }
 
 
-    /* KONTAK HP */
+    /* KONTAK */
+
     .kontak-container {
         grid-template-columns: 1fr;
     }
@@ -493,10 +774,13 @@ footer {
     }
 
 
-    /* FOOTER HP */
+    /* FOOTER */
+
     footer {
         font-size: 14px;
+
         padding: 15px 10px;
+
         border-radius: 20px 20px 0 0;
     }
 
