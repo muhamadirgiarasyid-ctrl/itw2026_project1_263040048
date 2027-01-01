@@ -1,328 +1,723 @@
 
 <!DOCTYPE html>
-<html lang="id">
+<html lang="en">
 
 <head>
+
+    <!-- Basic Configuration -->
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <title>Portfolio Irgi</title>
+    <title>Irgi's Portfolio</title>
 
-    <!-- CSS -->
-    <link rel="stylesheet" href="css/style.css">
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💻</text></svg>">
 
-    <!-- FONT BLACK OPS ONE -->
-    <link href="https://fonts.googleapis.com/css2?family=Black+Ops+One&display=swap" rel="stylesheet">
-
-    <!-- FONT ARIMO -->
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;700&family=Black+Ops+One&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
 
 </head>
 
+
 <body>
 
-    <!-- HEADER DAN NAVBAR -->
+    <!-- ==========================================
+         HEADER / NAVIGATION
+    =========================================== -->
+
     <header>
 
-        <nav>
+        <!-- Logo -->
+        <a href="#beranda" class="logo">
+            IRGI<b>.</b>
+        </a>
 
-            <h2>PORTOFOLIO<span>.</span></h2>
 
-            <ul>
-                <li><a href="#beranda">HOME</a></li>
-                <li><a href="#tentang">ABOUT</a></li>
-                <li><a href="#keahlian">SKILLS</a></li>
-                <li><a href="#sertifikat">CERTIFICATE</a></li>
-                <li><a href="#kontak">CONTACT</a></li>
-            </ul>
+        <!-- Mobile Menu -->
+        <input
+            type="checkbox"
+            id="menu"
+            aria-label="Open menu"
+        >
+
+        <label
+            for="menu"
+            class="burger"
+            aria-hidden="true"
+        >
+            ☰
+        </label>
+
+
+        <!-- Navigation Links -->
+        <nav aria-label="Main navigation">
+
+            <a href="#beranda">HOME</a>
+            <a href="#tentang">ABOUT</a>
+            <a href="#keahlian">SKILLS</a>
+            <a href="#proyek">PROJECTS</a>
+            <a href="#sertifikat">CERTIFICATES</a>
+            <a href="#faq">QUESTIONS</a>
+            <a href="#kontak">CONTACT</a>
 
         </nav>
+
+
+        <!-- Light Mode Toggle -->
+        <label class="tema">
+
+            <input type="checkbox" id="tema">
+
+            LIGHT MODE
+
+        </label>
 
     </header>
 
 
+    <!-- ==========================================
+         MAIN CONTENT
+    =========================================== -->
+
     <main>
 
-        <!-- BERANDA -->
-        <section id="beranda" class="beranda">
 
-            <div class="beranda-text">
+        <!-- ======================================
+             1. HOME
+        ======================================= -->
 
-                <h1>
-                    <span>Muhamad Irgi Arasyid</span>
-                </h1>
+        <section id="beranda" class="hero">
 
-                <h3>Web Developer & Data Analis</h3>
+            <!-- Profile Information -->
+            <article>
 
-                <p>
-                    Saya memiliki minat dalam dunia teknologi,
-                    khususnya pengembangan website dan pemrograman.
+                <h1>Muhamad Irgi Arasyid</h1>
+
+                <p class="role">
+
+                    ME
+
+                    <span class="kata">
+                        <span>Web Developer</span>
+                        <span>Data Analyst</span>
+                        <span>Technology Enthusiast</span>
+                    </span>
+
                 </p>
 
-                <a href="img/Button/cv.jpg"
-                   target="_blank"
-                   class="tombol">
+                <p>
+                    I have a strong interest in technology,
+                    especially website development and programming.
+                </p>
 
-                    VIEW CV
 
+                <!-- CV Buttons -->
+                <a
+                    class="btn"
+                    href="img/Button/cv.jpg"
+                    target="_blank"
+                >
+                    View CV
                 </a>
 
-            </div>
+                <a
+                    class="btn ghost"
+                    href="img/Button/cv.jpg"
+                    download
+                >
+                    Download CV
+                </a>
 
-            <img src="assets/profile.jpg" alt="Foto Irgi">
-
-        </section>
+            </article>
 
 
-        <!-- TENTANG SAYA -->
-        <section id="tentang">
+            <!-- Profile Picture -->
+            <figure class="foto">
 
-            <div class="tentang-container">
+                <img
+                    src="assets/profile.jpg"
+                    alt="Irgi's Profile Picture"
+                >
 
-                <h2>ABOUT</h2>
-
-                <div class="tentang-content">
-
-                    <p>
-                        Perkenalkan, nama saya Muhamad Irgi Arasyid.
-                        Saya merupakan seseorang yang memiliki ketertarikan
-                        besar terhadap dunia teknologi, khususnya di bidang
-                        Teknik Informatika dan pengembangan website
-                        (Web Development). Saya memiliki rasa ingin tahu
-                        yang tinggi, senang mempelajari hal-hal baru,
-                        serta tertarik memahami bagaimana teknologi dapat
-                        dimanfaatkan untuk menciptakan sesuatu yang bermanfaat.
-                        Saya juga memiliki pengalaman dalam mempelajari HTML,
-                        CSS, JavaScript, PHP, Laravel, dan berbagai teknologi
-                        pemrograman lainnya.
-                    </p>
-
-                    <p>
-                        Saat ini, saya terus berusaha mengembangkan kemampuan
-                        dan pengetahuan di bidang teknologi informasi,
-                        khususnya dalam membangun website yang kreatif,
-                        fungsional, dan mudah digunakan. Saya memiliki
-                        semangat untuk terus belajar, mencoba tantangan baru,
-                        serta meningkatkan kemampuan dalam menyelesaikan
-                        permasalahan melalui pemrograman. Bagi saya,
-                        proses belajar bukan hanya tentang memperoleh
-                        pengetahuan, tetapi juga tentang membangun pengalaman
-                        dan mempersiapkan diri untuk menjadi seorang
-                        Web Developer yang profesional, kompeten, dan mampu
-                        menghasilkan karya yang bermanfaat di masa depan.
-                    </p>
-
-                </div>
-
-            </div>
+            </figure>
 
         </section>
 
 
+        <!-- ======================================
+             2. ABOUT ME
+        ======================================= -->
 
-<!-- KEAHLIAN -->
-<section id="keahlian">
-    <h2>SKILLS</h2>
-    <div class="keahlian-container">
-        <div class="keahlian">
-            <div>HTML</div>
-            <div>CSS</div>
-            <div>PHP</div>
-            <div>MySQL</div>
-            <div>JavaScript</div>
-            <div>Laravel</div>
-            <div>Bootstrap</div>
-            <div>Game Development</div>
-        </div>
-    </div>
-</section>
+        <section id="tentang" class="reveal">
 
+            <h2>About Me</h2>
 
+            <article class="card">
 
-        <!-- SERTIFIKAT -->
-        <section id="sertifikat">
+                <p>
+                    Hello, my name is Muhamad Irgi Arasyid.
+                    I have a strong interest in technology,
+                    particularly in Informatics Engineering
+                    and website development (Web Development).
 
-            <h2>Sertifikat Saya</h2>
+                    I am a curious person who enjoys learning
+                    new things and exploring how technology
+                    can be used to create something useful.
 
-            <div class="sertifikat-container">
+                    I also have experience learning HTML,
+                    CSS, JavaScript, PHP, Laravel, and various
+                    other programming technologies.
+                </p>
 
-                <!-- SERTIFIKAT 1 -->
-                <div class="sertifikat-card">
+                <p>
+                    Currently, I continue to develop my skills
+                    in information technology, especially
+                    in building creative, functional,
+                    and user-friendly websites.
 
-                    <a href="img/Sertifikat/sertifikat1.jpeg"
-                       target="_blank"
-                       title="Lihat Sertifikat GAME 3D">
+                    For me, learning is not only about gaining
+                    knowledge but also about building experience
+                    and preparing myself to become a professional
+                    and competent Web Developer who can create
+                    meaningful and useful projects.
+                </p>
 
-                        <img src="img/Sertifikat/sertifikat1.jpeg"
-                             alt="Sertifikat GAME 3D C# dan Unity">
-
-                    </a>
-
-                    <h3>GAME 3D: C# & Unity</h3>
-
-                    <p>
-                        Sertifikat pembelajaran game development
-                        dengan C# dan Unity.
-                    </p>
-
-                    <span>CLICK THE IMAGE</span>
-
-                </div>
-
-
-                <!-- SERTIFIKAT 2 -->
-                <div class="sertifikat-card">
-
-                    <a href="img/Sertifikat/sertifikat2.jpeg"
-                       target="_blank"
-                       title="Lihat Sertifikat Database">
-
-                        <img src="img/Sertifikat/sertifikat2.jpeg"
-                             alt="Sertifikat Database SQL dan MySQL">
-
-                    </a>
-
-                    <h3>Database: SQL & MySQL</h3>
-
-                    <p>
-                        Sertifikat pembelajaran database SQL
-                        dan MySQL dari Oracle Academy.
-                    </p>
-
-                    <span>CLICK THE IMAGE</span>
-
-                </div>
-
-
-                <!-- SERTIFIKAT 3 -->
-                <div class="sertifikat-card">
-
-                    <a href="img/Sertifikat/sertifikat3.jpeg"
-                       target="_blank"
-                       title="Lihat Sertifikat PHP">
-
-                        <img src="img/Sertifikat/sertifikat3.jpeg"
-                             alt="Sertifikat PHP dan MySQL">
-
-                    </a>
-
-                    <h3>PHP & MySQL</h3>
-
-                    <p>
-                        Sertifikat pembelajaran PHP dan MySQL.
-                    </p>
-
-                    <span>CLICK THE IMAGE</span>
-
-                </div>
-
-            </div>
+            </article>
 
         </section>
 
 
-        <!-- KONTAK SAYA -->
-        <section id="kontak">
+        <!-- ======================================
+             3. SKILLS
+        ======================================= -->
 
-            <h2>Kontak Saya</h2>
+        <section id="keahlian" class="reveal">
 
-            <p>
-                Silakan hubungi saya melalui formulir
-                atau media sosial berikut.
-            </p>
-
-            <div class="kontak-container">
+            <h2>My Skills</h2>
 
 
-                <!-- FORM EMAIL -->
-                <div class="kontak-form">
+            <!-- Category Filter -->
+            <fieldset class="filter">
 
-                    <h3>Kirim Pesan</h3>
+                <legend>Filter by Category</legend>
 
-                    <form action="mailto:muhamadirgiarasyid@gmail.com"
-                          method="post"
-                          enctype="text/plain">
+                <label>
+                    <input
+                        type="radio"
+                        name="f"
+                        id="f-all"
+                        checked
+                    >
+                    All
+                </label>
 
-                        <input
-                            type="text"
-                            name="Nama"
-                            placeholder="Nama Lengkap"
-                            required
+                <label>
+                    <input
+                        type="radio"
+                        name="f"
+                        id="f-front"
+                    >
+                    Frontend
+                </label>
+
+                <label>
+                    <input
+                        type="radio"
+                        name="f"
+                        id="f-back"
+                    >
+                    Backend
+                </label>
+
+                <label>
+                    <input
+                        type="radio"
+                        name="f"
+                        id="f-lain"
+                    >
+                    Others
+                </label>
+
+            </fieldset>
+
+
+            <!-- Skills List -->
+            <ul class="skills">
+
+                <!-- Frontend Skills -->
+                <li data-k="front">HTML</li>
+                <li data-k="front">CSS</li>
+                <li data-k="front">JavaScript</li>
+                <li data-k="front">Bootstrap</li>
+
+
+                <!-- Backend Skills -->
+                <li data-k="back">PHP</li>
+                <li data-k="back">Laravel</li>
+                <li data-k="back">MySQL</li>
+
+
+                <!-- Other Skills -->
+                <li data-k="lain">Game Development</li>
+
+            </ul>
+
+        </section>
+
+
+        <!-- ======================================
+             4. PROJECTS
+        ======================================= -->
+
+        <section id="proyek" class="reveal">
+
+            <h2>My Projects</h2>
+
+            <!-- Replace the titles, descriptions, and links with your actual projects -->
+
+            <ul class="grid">
+
+
+                <!-- Project 1 -->
+                <li>
+
+                    <article class="card">
+
+                        <h3>Project Name 1</h3>
+
+                        <p>
+                            Write a short description of your project here.
+                        </p>
+
+                        <a
+                            href="https://github.com/muhamadirgiarasyid-ctrl"
+                            target="_blank"
+                        >
+                            View on GitHub
+                        </a>
+
+                    </article>
+
+                </li>
+
+
+                <!-- Project 2 -->
+                <li>
+
+                    <article class="card">
+
+                        <h3>Project Name 2</h3>
+
+                        <p>
+                            Write a short description of your project here.
+                        </p>
+
+                        <a
+                            href="https://github.com/muhamadirgiarasyid-ctrl"
+                            target="_blank"
+                        >
+                            View on GitHub
+                        </a>
+
+                    </article>
+
+                </li>
+
+
+                <!-- Project 3 -->
+                <li>
+
+                    <article class="card">
+
+                        <h3>Project Name 3</h3>
+
+                        <p>
+                            Write a short description of your project here.
+                        </p>
+
+                        <a
+                            href="https://github.com/muhamadirgiarasyid-ctrl"
+                            target="_blank"
+                        >
+                            View on GitHub
+                        </a>
+
+                    </article>
+
+                </li>
+
+            </ul>
+
+        </section>
+
+
+        <!-- ======================================
+             5. CERTIFICATES
+        ======================================= -->
+
+        <section id="sertifikat" class="reveal">
+
+            <h2>My Certificates</h2>
+
+            <ul class="grid">
+
+
+                <!-- Certificate 1 -->
+                <li>
+
+                    <figure class="card">
+
+                        <!-- Certificate Image -->
+                        <button
+                            class="zoom"
+                            popovertarget="s1"
                         >
 
-                        <input
-                            type="email"
-                            name="Email"
-                            placeholder="Alamat Email"
-                            required
-                        >
+                            <img
+                                src="img/Sertifikat/sertifikat1.jpeg"
+                                alt="Game 3D C# and Unity Certificate"
+                            >
 
-                        <textarea
-                            name="Pesan"
-                            placeholder="Tulis pesan kamu..."
-                            rows="5"
-                            required
-                        ></textarea>
-
-                        <button type="submit">
-                            Kirim Pesan
                         </button>
 
-                    </form>
 
-                </div>
+                        <!-- Certificate Preview -->
+                        <dialog id="s1" popover>
+
+                            <button
+                                popovertarget="s1"
+                                popovertargetaction="hide"
+                            >
+                                Close ✕
+                            </button>
+
+                            <img
+                                src="img/Sertifikat/sertifikat1.jpeg"
+                                alt="Game 3D C# and Unity Certificate"
+                            >
+
+                        </dialog>
 
 
-                <!-- MEDIA SOSIAL -->
-                <div class="kontak-sosial">
+                        <!-- Certificate Information -->
+                        <figcaption>
 
-                    <h3>Media Sosial</h3>
+                            <h3>Game 3D: C# &amp; Unity</h3>
 
-                    <p>
-                        Temukan dan hubungi saya melalui
-                        media sosial berikut.
-                    </p>
+                            <p>
+                                Learning game development
+                                using C# and Unity.
+                            </p>
 
-                    <a href="mailto:muhamadirgiarasyid@gmail.com"
-                       target="_blank">
+                        </figcaption>
 
+                    </figure>
+
+                </li>
+
+
+                <!-- Certificate 2 -->
+                <li>
+
+                    <figure class="card">
+
+                        <!-- Certificate Image -->
+                        <button
+                            class="zoom"
+                            popovertarget="s2"
+                        >
+
+                            <img
+                                src="img/Sertifikat/sertifikat2.jpeg"
+                                alt="Database SQL and MySQL Certificate"
+                            >
+
+                        </button>
+
+
+                        <!-- Certificate Preview -->
+                        <dialog id="s2" popover>
+
+                            <button
+                                popovertarget="s2"
+                                popovertargetaction="hide"
+                            >
+                                Close ✕
+                            </button>
+
+                            <img
+                                src="img/Sertifikat/sertifikat2.jpeg"
+                                alt="Database SQL and MySQL Certificate"
+                            >
+
+                        </dialog>
+
+
+                        <!-- Certificate Information -->
+                        <figcaption>
+
+                            <h3>Database: SQL &amp; MySQL</h3>
+
+                            <p>
+                                Database learning from Oracle Academy.
+                            </p>
+
+                        </figcaption>
+
+                    </figure>
+
+                </li>
+
+
+                <!-- Certificate 3 -->
+                <li>
+
+                    <figure class="card">
+
+                        <!-- Certificate Image -->
+                        <button
+                            class="zoom"
+                            popovertarget="s3"
+                        >
+
+                            <img
+                                src="img/Sertifikat/sertifikat3.jpeg"
+                                alt="PHP and MySQL Certificate"
+                            >
+
+                        </button>
+
+
+                        <!-- Certificate Preview -->
+                        <dialog id="s3" popover>
+
+                            <button
+                                popovertarget="s3"
+                                popovertargetaction="hide"
+                            >
+                                Close ✕
+                            </button>
+
+                            <img
+                                src="img/Sertifikat/sertifikat3.jpeg"
+                                alt="PHP and MySQL Certificate"
+                            >
+
+                        </dialog>
+
+
+                        <!-- Certificate Information -->
+                        <figcaption>
+
+                            <h3>PHP &amp; MySQL</h3>
+
+                            <p>
+                                Learning PHP and MySQL.
+                            </p>
+
+                        </figcaption>
+
+                    </figure>
+
+                </li>
+
+            </ul>
+
+        </section>
+
+
+        <!-- ======================================
+             6. FAQ / QUESTIONS
+        ======================================= -->
+
+        <section id="faq" class="reveal">
+
+            <h2>Frequently Asked Questions</h2>
+
+
+            <!-- Question 1 -->
+            <details class="card" name="faq">
+
+                <summary>
+                    What technologies have you learned?
+                </summary>
+
+                <p>
+                    HTML, CSS, JavaScript, PHP, Laravel,
+                    and other programming technologies.
+                </p>
+
+            </details>
+
+
+            <!-- Question 2 -->
+            <details class="card" name="faq">
+
+                <summary>
+                    What are your current goals?
+                </summary>
+
+                <p>
+                    Building creative, functional, and user-friendly
+                    websites while developing my knowledge
+                    and understanding of cybersecurity.
+                </p>
+
+            </details>
+
+
+            <!-- Question 3 -->
+            <details class="card" name="faq">
+
+                <summary>
+                    How can I contact you?
+                </summary>
+
+                <p>
+                    You can contact me through the contact form,
+                    email, Instagram, or GitHub in the contact section.
+                </p>
+
+            </details>
+
+        </section>
+
+
+        <!-- ======================================
+             7. CONTACT
+        ======================================= -->
+
+        <section id="kontak" class="reveal">
+
+            <h2>Contact Me</h2>
+
+            <article class="kontak">
+
+
+                <!-- Contact Form -->
+                <form
+                    class="card"
+                    action="https://formspree.io/f/KODE_KAMU"
+                    method="post"
+                >
+
+                    <!-- Email Subject -->
+                    <input
+                        type="hidden"
+                        name="_subject"
+                        value="New Message from Portfolio"
+                    >
+
+
+                    <!-- Spam Protection -->
+                    <input
+                        type="text"
+                        name="_gotcha"
+                        hidden
+                        tabindex="-1"
+                        autocomplete="off"
+                    >
+
+
+                    <!-- Full Name -->
+                    <input
+                        name="nama"
+                        placeholder="Full Name"
+                        aria-label="Full Name"
+                        required
+                    >
+
+
+                    <!-- Email Address -->
+                    <input
+                        name="email"
+                        type="email"
+                        placeholder="Email Address"
+                        aria-label="Email Address"
+                        required
+                    >
+
+
+                    <!-- Message -->
+                    <textarea
+                        name="pesan"
+                        rows="5"
+                        maxlength="500"
+                        placeholder="Write your message"
+                        aria-label="Message"
+                        required
+                    ></textarea>
+
+
+                    <!-- Submit Button -->
+                    <button class="btn">
+                        Send Message
+                    </button>
+
+                </form>
+
+
+                <!-- Social Media -->
+                <address class="card sosial">
+
+                    <a href="mailto:muhamadirgiarasyid@gmail.com">
                         Email
-
                     </a>
 
-                    <a href="https://www.instagram.com/mhmdigi_/"
-                       target="_blank">
-
+                    <a
+                        href="https://www.instagram.com/mhmdigi_/"
+                        target="_blank"
+                    >
                         Instagram
-
                     </a>
 
-                    <a href="https://github.com/muhamadirgiarasyid-ctrl"
-                       target="_blank">
-
+                    <a
+                        href="https://github.com/muhamadirgiarasyid-ctrl"
+                        target="_blank"
+                    >
                         GitHub
-
                     </a>
 
-                </div>
+                </address>
 
-            </div>
+            </article>
 
         </section>
 
     </main>
 
 
-    <!-- FOOTER -->
+    <!-- ==========================================
+         FOOTER
+    =========================================== -->
+
     <footer>
 
-        <p>
-            &copy; 2026 Irgi Arasyid. All Rights Reserved.
-        </p>
+        © 2027 Irgi Arasyid. All Rights Reserved.
 
     </footer>
+
+
+    <!-- ==========================================
+         BACK TO TOP BUTTON
+    =========================================== -->
+
+    <a
+        href="#beranda"
+        id="atas"
+        aria-label="Back to top"
+    >
+        ↑
+    </a>
 
 </body>
 
